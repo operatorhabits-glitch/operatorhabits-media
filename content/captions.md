@@ -1019,3 +1019,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #moneyhabits #smallbusiness #spending #habits
 
 Source: none needed (general spending-review habit, no research claim).
+
+## 2026-12-01 reel — Making big decisions at 11 p.m.? (Mindset, 12.9 s, question hook, short reel, evening-moment experiment)
+Making big decisions at 11 p.m.?
+
+Late at night, everything feels more urgent than it is.
+
+Most decisions can wait until you've slept.
+
+Tonight: write the decision down. Make the call after breakfast.
+
+What's a decision you're glad you slept on?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #entrepreneurmindset #decisionmaking #eveningroutine #habits
+
+Source: none needed (general decision-timing habit, no research claim).
