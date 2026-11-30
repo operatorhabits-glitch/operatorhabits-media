@@ -1,0 +1,9 @@
+{
+ "shift": 0,
+ "scenes": [
+  {"size": 140, "lines": ["Hard workout", "*right *before *bed?"]},
+  {"size": 112, "lines": ["Evening training is fine.", "A *hard session close to bed *can *delay *sleep."]},
+  {"size": 108, "lines": ["Tonight: finish *hard training *an *hour before bed."]},
+  {"size": 128, "lines": ["Follow for *one habit a day."]}
+ ]
+}

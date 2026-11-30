@@ -1036,3 +1036,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #entrepreneurmindset #decisionmaking #eveningroutine #habits
 
 Source: none needed (general decision-timing habit, no research claim).
+
+## 2026-12-02 reel — Hard workout right before bed? (Energy, 13.2 s, question hook, short reel)
+Hard workout right before bed?
+
+Training in the evening is fine for most people.
+
+A research review found evening exercise generally didn't hurt sleep, but a hard session ending within about an hour of bedtime could make it take longer to fall asleep.
+
+Tonight: finish hard training at least an hour before bed. Keep anything later easy.
+
+What time do you usually train?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #sleephabits #training #energy #habits
+
+Source: Stutz, Eiholzer & Spengler (2019), "Effects of Evening Exercise on Sleep in Healthy Participants: A Systematic Review and Meta-Analysis", Sports Medicine 49(2):269–287.
