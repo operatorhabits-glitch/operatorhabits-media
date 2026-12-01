@@ -1053,3 +1053,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #sleephabits #training #energy #habits
 
 Source: Stutz, Eiholzer & Spengler (2019), "Effects of Evening Exercise on Sleep in Healthy Participants: A Systematic Review and Meta-Analysis", Sports Medicine 49(2):269–287.
+
+## 2026-12-03 reel — Is your focus time in your calendar? (Focus, 12.2 s, question hook, short reel)
+Is your focus time in your calendar?
+
+If it isn't booked, meetings and messages fill the day first.
+
+A block in the calendar is a promise you can see and protect.
+
+Tonight: book tomorrow's 90-minute focus block like a meeting. Give it a name and keep it.
+
+What time of day is your best focus?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #deepwork #focus #timeblocking #habits
+
+Source: none needed (calendar time-blocking habit, no research claim).

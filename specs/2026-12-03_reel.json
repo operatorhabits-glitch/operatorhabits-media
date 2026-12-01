@@ -1,0 +1,9 @@
+{
+ "shift": 0,
+ "scenes": [
+  {"size": 132, "lines": ["Is your focus time", "*in *your *calendar?"]},
+  {"size": 112, "lines": ["If it isn't booked,", "*meetings *take *it."]},
+  {"size": 108, "lines": ["Tonight: book tomorrow's *90-minute *focus *block like a meeting."]},
+  {"size": 128, "lines": ["Follow for *one habit a day."]}
+ ]
+}
