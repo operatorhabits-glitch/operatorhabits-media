@@ -84,7 +84,7 @@ Notes:
 | 2026-11-30 | 18:00 | reel | Money | Paying for apps you forgot about? (month-end 10-minute subscription check on last month's statement, cancel what you didn't use; 12.4 s, question-hook test, short reel, no research claim) | media/2026-11-30/operatorhabits_2026-11-30_reel.mp4 | 6b0a79cbcf6d9177300794e0 | sent |
 | 2026-12-01 | 18:00 | reel | Mindset | Making big decisions at 11 p.m.? (write it down, decide after breakfast; 12.9 s, question hook, evening-moment experiment, no research claim) | media/2026-12-01/operatorhabits_2026-12-01_reel.mp4 | 6b0bcb54c2c05b6cf4d55d56 | scheduled |
 | 2026-12-02 | 18:00 | reel | Energy | Hard workout right before bed? (finish hard training an hour before bed; evening exercise and sleep, Stutz et al. 2019; 13.2 s, question hook, short reel) | media/2026-12-02/operatorhabits_2026-12-02_reel.mp4 | 6b0d1cca3e3c74012224c272 | scheduled |
-| 2026-12-03 | 18:00 | reel | Focus | Is your focus time in your calendar? (book tomorrow's 90-minute focus block tonight like a meeting; 12.2 s, question hook, short reel, no research claim) | media/2026-12-03/operatorhabits_2026-12-03_reel.mp4 | PENDING | scheduled |
+| 2026-12-03 | 18:00 | reel | Focus | Is your focus time in your calendar? (book tomorrow's 90-minute focus block tonight like a meeting; 12.2 s, question hook, short reel, no research claim) | media/2026-12-03/operatorhabits_2026-12-03_reel.mp4 | 6b0e6e5fcf30ce2bf04b1739 | scheduled |
 
 - 2026-11-16: Monday weekly report sent by notification (stock key still missing, carousels still paused pending Mateo's Account Status check).
 - 2026-11-17: daily run done (Tuesday, no report per weekly cadence). Queue: reels 11-17, 11-18, 11-19 at 18:00; carousels still paused.
@@ -101,3 +101,4 @@ Notes:
 - 2026-11-28: daily run done (Saturday, no report per weekly cadence). Queue: reels 11-28, 11-29, 11-30 at 18:00; carousels still paused.
 - 2026-11-29: daily run done (Sunday, no report per weekly cadence). Queue: reels 11-29, 11-30, 12-01 at 18:00; carousels still paused.
 - 2026-11-30: daily run done; Monday weekly report sent by notification (stock key still missing, carousels still paused pending Mateo's Account Status check). Queue: reels 11-30, 12-01, 12-02 at 18:00; carousels still paused.
+- 2026-12-01: daily run done (Tuesday, no report per weekly cadence). Queue: reels 12-01, 12-02, 12-03 at 18:00; carousels still paused.
