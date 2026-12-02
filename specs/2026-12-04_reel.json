@@ -1,0 +1,9 @@
+{
+ "shift": 0,
+ "scenes": [
+  {"size": 132, "lines": ["Checking the clock", "*at *3 *a.m.?"]},
+  {"size": 112, "lines": ["Watching the time", "*can *keep *you *up."]},
+  {"size": 108, "lines": ["Tonight: turn the clock *away *from *the *bed. Phone out of reach."]},
+  {"size": 128, "lines": ["Follow for *one habit a day."]}
+ ]
+}

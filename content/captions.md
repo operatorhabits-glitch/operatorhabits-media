@@ -1070,3 +1070,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #deepwork #focus #timeblocking #habits
 
 Source: none needed (calendar time-blocking habit, no research claim).
+
+## 2026-12-04 reel — Checking the clock at 3 a.m.? (Energy, 11.7 s, question hook, short reel)
+Checking the clock at 3 a.m.?
+
+Every look starts the maths: how many hours are left.
+
+In one study, people with insomnia who were told to watch a clock worried more and took longer to fall asleep than people who couldn't see one.
+
+Tonight: turn the clock away from the bed. Phone out of reach.
+
+Do you check the time when you wake up at night?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #sleephabits #eveningroutine #energy #habits
+
+Source: Tang, Schmidt & Harvey (2007), "Effects of clock monitoring and electronic devices on sleep in insomnia", Journal of Behavior Therapy and Experimental Psychiatry 38(1):40–55.
