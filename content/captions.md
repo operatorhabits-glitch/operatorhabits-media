@@ -1086,4 +1086,4 @@ Follow @operatorhabits for one habit a day.
 
 #founderhabits #sleephabits #eveningroutine #energy #habits
 
-Source: Tang, Schmidt & Harvey (2007), "Effects of clock monitoring and electronic devices on sleep in insomnia", Journal of Behavior Therapy and Experimental Psychiatry 38(1):40–55.
+Source: Tang, Schmidt & Harvey (2007), "Sleeping with the enemy: clock monitoring in the maintenance of insomnia", Journal of Behavior Therapy and Experimental Psychiatry 38(1):40–55.
