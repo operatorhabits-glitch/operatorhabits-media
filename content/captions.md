@@ -1087,3 +1087,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #sleephabits #eveningroutine #energy #habits
 
 Source: Tang, Schmidt & Harvey (2007), "Sleeping with the enemy: clock monitoring in the maintenance of insomnia", Journal of Behavior Therapy and Experimental Psychiatry 38(1):40–55.
+
+## 2026-12-05 reel — Card saved in every shopping app? (Money, 13.0 s, question hook, evening-moment experiment, short reel)
+Card saved in every shopping app?
+
+One tap to buy means no pause between wanting it and paying for it.
+
+Typing your card number in by hand is a small moment to ask: do I need this?
+
+Tonight: delete your saved card from shopping apps. Keep it saved only where you pay bills.
+
+Which app makes it too easy to buy?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #moneyhabits #spending #smallbusiness #habits
+
+Source: none needed (saved-card friction habit, no research claim).
