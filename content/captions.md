@@ -1104,3 +1104,37 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #moneyhabits #spending #smallbusiness #habits
 
 Source: none needed (saved-card friction habit, no research claim).
+
+## 2026-12-06 reel — Workday with no end time? (Focus, 11.2 s, question hook, Sunday-evening plan-for-tomorrow, short reel; replaces the 12-03 retry, which turned out to have published)
+Workday with no end time?
+
+Then the work stretches to fill it, and the evening goes with it.
+
+A fixed stop time makes you choose what really has to get done today.
+
+Tonight: write tomorrow's stop time at the top of your list.
+
+What time do you want to stop working tomorrow?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #deepwork #focus #timemanagement #habits
+
+Source: none needed (fixed end-of-workday habit, no research claim).
+
+## 2026-12-07 reel — Warm shower right before bed? (Energy, 12.7 s, question hook, evening sleep moment, short reel)
+Warm shower right before bed?
+
+The timing matters more than you'd think.
+
+A review of studies found that a warm shower or bath about 1 to 2 hours before bed helped people fall asleep faster.
+
+Tonight: warm shower 1 to 2 hours before bed. Then a cool bedroom.
+
+When do you usually shower: morning or evening?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #sleephabits #eveningroutine #energy #habits
+
+Source: Haghayegh et al. (2019), "Before-bedtime passive body heating by warm shower or bath to improve sleep: a systematic review and meta-analysis", Sleep Medicine Reviews 46:124–135.

@@ -1,0 +1,9 @@
+{
+ "shift": 2,
+ "scenes": [
+  {"size": 132, "lines": ["Workday with", "*no *end *time?"]},
+  {"size": 112, "lines": ["Then the work", "*stretches *to *fill *it."]},
+  {"size": 108, "lines": ["Tonight: write tomorrow's *stop *time at the top of your list."]},
+  {"size": 128, "lines": ["Follow for *one habit a day."]}
+ ]
+}
