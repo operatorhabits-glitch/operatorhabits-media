@@ -1138,3 +1138,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #sleephabits #eveningroutine #energy #habits
 
 Source: Haghayegh et al. (2019), "Before-bedtime passive body heating by warm shower or bath to improve sleep: a systematic review and meta-analysis", Sleep Medicine Reviews 46:124–135.
+
+## 2026-12-08 reel — Doing every task yourself? (Mindset, 12.9 s, question hook, short reel, no research claim)
+Doing every task yourself?
+
+Some tasks need you. Most just need doing.
+
+Every hour on work someone else could do is an hour not spent on the work only you can do.
+
+Tonight: list 3 tasks from this week someone else could do. Hand off one before Friday.
+
+Which task would you hand off first?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #entrepreneurmindset #delegation #smallbusiness #habits
+
+Source: none needed (delegation habit, no research claim).

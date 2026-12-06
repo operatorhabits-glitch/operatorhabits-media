@@ -1,0 +1,9 @@
+{
+ "shift": 2,
+ "scenes": [
+  {"size": 132, "lines": ["Doing *every *task", "*yourself?"]},
+  {"size": 112, "lines": ["Some tasks *need *you.", "Most *just *need *doing."]},
+  {"size": 104, "lines": ["Tonight: list *3 tasks someone else could do. Hand off *one this week."]},
+  {"size": 128, "lines": ["Follow for *one habit a day."]}
+ ]
+}
