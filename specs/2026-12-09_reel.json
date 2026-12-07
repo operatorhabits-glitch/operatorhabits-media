@@ -1,0 +1,9 @@
+{
+ "shift": 1,
+ "scenes": [
+  {"size": 132, "lines": ["Working with", "*30|thirty *tabs *open?"]},
+  {"size": 112, "lines": ["Each open tab is", "*one *more", "*thing *to *do."]},
+  {"size": 108, "lines": ["Tomorrow: before you start, close *every *tab but *one."]},
+  {"size": 128, "lines": ["Follow for *one habit a day."]}
+ ]
+}

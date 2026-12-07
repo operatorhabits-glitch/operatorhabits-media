@@ -1155,3 +1155,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #entrepreneurmindset #delegation #smallbusiness #habits
 
 Source: none needed (delegation habit, no research claim).
+
+## 2026-12-09 reel — Working with 30 tabs open? (Focus, 12.3 s, question hook, short reel, no research claim)
+Working with 30 tabs open?
+
+Each open tab is one more thing to do, sitting in the corner of your eye.
+
+One tab means one job on the screen.
+
+Tomorrow: before your first focus block, close every tab but the one you need.
+
+How many tabs do you have open right now?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #deepwork #focus #productivitytips #habits
+
+Source: none needed (workspace-setup habit, no research claim).
