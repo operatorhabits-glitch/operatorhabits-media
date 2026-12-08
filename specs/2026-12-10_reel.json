@@ -1,0 +1,32 @@
+{
+ "shift": 0,
+ "scenes": [
+  {
+   "size": 132,
+   "num": "Sleep fix #1",
+   "lines": [
+    "Lying awake",
+    "*for *an *hour?"
+   ]
+  },
+  {
+   "size": 108,
+   "lines": [
+    "Stay awake in bed",
+    "and *bed *starts *to *mean *awake."
+   ]
+  },
+  {
+   "size": 108,
+   "lines": [
+    "Tonight: awake *20 *minutes? Get up. Dim light, dull book. Back to bed when sleepy."
+   ]
+  },
+  {
+   "size": 128,
+   "lines": [
+    "Follow for *one habit a day."
+   ]
+  }
+ ]
+}

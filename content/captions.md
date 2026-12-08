@@ -1172,3 +1172,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #deepwork #focus #productivitytips #habits
 
 Source: none needed (workspace-setup habit, no research claim).
+
+## 2026-12-10 reel — Sleep fix #1: Lying awake for an hour? (Energy, 13.6 s, question hook, evening sleep moment, first "Sleep fix" series reel)
+Lying awake for an hour?
+
+Sleep fix #1: one small change for better nights.
+
+Stay awake in bed long enough and bed starts to mean awake.
+
+Tonight: if you're still awake after about 20 minutes, get up. Dim light, a dull book. Back to bed when you feel sleepy.
+
+What keeps you up when you can't sleep?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #sleephabits #eveningroutine #energy #habits
+
+Source: Edinger et al. (2021), "Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline", J Clin Sleep Med 17(2):255–262 (stimulus control: leave the bed when unable to sleep, return when sleepy).
