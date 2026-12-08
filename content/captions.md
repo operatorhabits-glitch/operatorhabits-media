@@ -1176,7 +1176,7 @@ Source: none needed (workspace-setup habit, no research claim).
 ## 2026-12-10 reel — Sleep fix #1: Lying awake for an hour? (Energy, 13.6 s, question hook, evening sleep moment, first "Sleep fix" series reel)
 Lying awake for an hour?
 
-Sleep fix #1: one small change for better nights.
+Sleep fix no. 1: one small change for better nights.
 
 Stay awake in bed long enough and bed starts to mean awake.
 
