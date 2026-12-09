@@ -1189,3 +1189,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #sleephabits #eveningroutine #energy #habits
 
 Source: Edinger et al. (2021), "Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline", J Clin Sleep Med 17(2):255–262 (stimulus control: leave the bed when unable to sleep, return when sleepy).
+
+## 2026-12-11 reel — Receipts in a pile until tax time? (Money, 13.1 s, question hook, short reel, year-end timing, no research claim)
+Receipts in a pile until tax time?
+
+Then year-end means a treasure hunt through bags, inboxes and wallets.
+
+A few minutes once a week keeps them all in one place.
+
+Tonight: photo this week's receipts into one folder. Repeat every Friday.
+
+Where do your receipts end up right now?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #moneyhabits #smallbusiness #bookkeeping #habits
+
+Source: none needed (record-keeping habit, no research claim).
