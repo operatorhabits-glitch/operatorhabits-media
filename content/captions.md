@@ -1206,3 +1206,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #moneyhabits #smallbusiness #bookkeeping #habits
 
 Source: none needed (record-keeping habit, no research claim).
+
+## 2026-12-12 reel — Sleep fix #2: Sleeping with a light on? (Energy, 13.3 s, question hook, "Sleep fix" series)
+Sleeping with a light on?
+
+Sleep fix no. 2: one small change for better nights.
+
+In a lab study, healthy adults who slept one night with a dim overhead light on had a higher heart rate during sleep than when they slept in the dark.
+
+Tonight: lights off. Cover the standby lights. Curtains shut.
+
+What's the brightest light in your bedroom at night?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #sleephabits #eveningroutine #energy #habits
+
+Source: Mason, Grimaldi, Reid, Warlick, Malkani, Abbott & Zee (2022), "Light exposure during sleep impairs cardiometabolic function", PNAS 119(12):e2113290119 (one night with ~100 lux overhead light vs <3 lux raised heart rate during sleep).

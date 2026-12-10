@@ -91,9 +91,10 @@ Notes:
 | 2026-12-06 | 18:00 | reel | Focus | Workday with no end time? (write tomorrow's stop time at the top of the list tonight; 11.2 s, question hook, Sunday-evening plan-for-tomorrow, no research claim) | media/2026-12-06/operatorhabits_2026-12-06_reel.mp4 | 6b13b47f440ea314296b2b6c | sent |
 | 2026-12-07 | 18:00 | reel | Energy | Warm shower right before bed? (warm shower 1–2 h before bed; Haghayegh et al. 2019; 12.7 s, question hook, evening sleep moment) | media/2026-12-07/operatorhabits_2026-12-07_reel.mp4 | 6b13b480553e4aa09cf6ebd5 | sent |
 | 2026-12-08 | 18:00 | reel | Mindset | Doing every task yourself? (list 3 tasks someone else could do, hand off one this week; 12.9 s, question hook, short reel, no research claim) | media/2026-12-08/operatorhabits_2026-12-08_reel.mp4 | 6b1505b61835e1e9e923a23f | sent |
-| 2026-12-09 | 18:00 | reel | Focus | Working with 30 tabs open? (close every tab but one before the first focus block; 12.3 s, question hook, short reel, no research claim) | media/2026-12-09/operatorhabits_2026-12-09_reel.mp4 | 6b1657abd51de05ba65e5bb9 | scheduled |
+| 2026-12-09 | 18:00 | reel | Focus | Working with 30 tabs open? (close every tab but one before the first focus block; 12.3 s, question hook, short reel, no research claim) | media/2026-12-09/operatorhabits_2026-12-09_reel.mp4 | 6b1657abd51de05ba65e5bb9 | sent |
 | 2026-12-10 | 18:00 | reel | Energy | Sleep fix #1: Lying awake for an hour? (get up after ~20 min awake, back when sleepy; stimulus control, AASM guideline Edinger et al. 2021; 13.6 s, question hook, first "Sleep fix" series reel) | media/2026-12-10/operatorhabits_2026-12-10_reel.mp4 | 6b17a8bce9a01f6c1caa0cfc | scheduled |
 | 2026-12-11 | 18:00 | reel | Money | Receipts in a pile until tax time? (photo the week's receipts into one folder every Friday; 13.1 s, question hook, year-end timing, no research claim) | media/2026-12-11/operatorhabits_2026-12-11_reel.mp4 | 6b18fa2ae4418da6b9f53b2e | scheduled |
+| 2026-12-12 | 18:00 | reel | Energy | Sleep fix #2: Sleeping with a light on? (dark room: lights off, cover standby lights, curtains shut; light during sleep, Mason et al. 2022; 13.3 s, question hook, second "Sleep fix" series reel) | media/2026-12-12/operatorhabits_2026-12-12_reel.mp4 | PENDING | scheduled |
 
 - 2026-11-16: Monday weekly report sent by notification (stock key still missing, carousels still paused pending Mateo's Account Status check).
 - 2026-11-17: daily run done (Tuesday, no report per weekly cadence). Queue: reels 11-17, 11-18, 11-19 at 18:00; carousels still paused.
@@ -119,3 +120,5 @@ Notes:
 - 2026-12-07: daily run done; Monday weekly report sent by notification (stock key still missing, carousels still paused pending Mateo's Account Status check). Queue: reels 12-07, 12-08, 12-09 at 18:00; carousels still paused.
 - 2026-12-08: daily run done (Tuesday, no report per weekly cadence). Queue: reels 12-08, 12-09, 12-10 at 18:00; carousels still paused.
 - 2026-12-09: daily run done (Wednesday, no report per weekly cadence). Queue: reels 12-09, 12-10, 12-11 at 18:00; carousels still paused. Note: Buffer upload_asset now needs extra connector permission, but create_post with a direct video URL still works.
+
+- 2026-12-10: daily run done (Thursday, no report per weekly cadence). Queue: reels 12-10, 12-11, 12-12 at 18:00; carousels still paused.

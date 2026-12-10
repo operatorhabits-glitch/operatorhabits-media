@@ -1,0 +1,31 @@
+{
+ "shift": 0,
+ "scenes": [
+  {
+   "size": 132,
+   "num": "Sleep fix #2",
+   "lines": [
+    "Sleeping with",
+    "*a *light *on?"
+   ]
+  },
+  {
+   "size": 104,
+   "lines": [
+    "In a lab study, a dim light on all night *raised *heart *rate during sleep."
+   ]
+  },
+  {
+   "size": 108,
+   "lines": [
+    "Tonight: *lights *off. Cover the standby lights. Curtains shut."
+   ]
+  },
+  {
+   "size": 128,
+   "lines": [
+    "Follow for *one habit a day."
+   ]
+  }
+ ]
+}
