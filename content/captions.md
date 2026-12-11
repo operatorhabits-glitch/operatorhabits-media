@@ -1223,3 +1223,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #sleephabits #eveningroutine #energy #habits
 
 Source: Mason, Grimaldi, Reid, Warlick, Malkani, Abbott & Zee (2022), "Light exposure during sleep impairs cardiometabolic function", PNAS 119(12):e2113290119 (one night with ~100 lux overhead light vs <3 lux raised heart rate during sleep).
+
+## 2026-12-13 reel — Comparing your day 1 to someone's year 10? (Mindset, 13.1 s, question hook)
+Comparing your day 1 to someone's year 10?
+
+You see their results. Not the years it took to get there.
+
+The only fair comparison is with your own last month.
+
+Tonight: compare this month to last month. Not to anyone else.
+
+What's one thing you do better than a month ago?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #entrepreneurmindset #mindset #smallbusiness #habits
+
+Source: none needed (reflection habit, no research claim).
