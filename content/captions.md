@@ -1240,3 +1240,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #entrepreneurmindset #mindset #smallbusiness #habits
 
 Source: none needed (reflection habit, no research claim).
+
+## 2026-12-14 reel — December spending with no limit? (Money, 13.0 s, question hook)
+December spending with no limit?
+
+Gifts, dinners, travel. Without a number, each one feels small.
+
+One limit for the month makes every extra buy a choice, not a habit.
+
+Tonight: write one December spending limit. Check it before every buy.
+
+What takes the biggest share of your December budget?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #moneyhabits #spending #smallbusiness #habits
+
+Source: none needed (budgeting habit, no research claim).
