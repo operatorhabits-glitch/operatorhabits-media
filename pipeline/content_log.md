@@ -96,7 +96,7 @@ Notes:
 | 2026-12-11 | 18:00 | reel | Money | Receipts in a pile until tax time? (photo the week's receipts into one folder every Friday; 13.1 s, question hook, year-end timing, no research claim) | media/2026-12-11/operatorhabits_2026-12-11_reel.mp4 | 6b18fa2ae4418da6b9f53b2e | sent |
 | 2026-12-12 | 18:00 | reel | Energy | Sleep fix #2: Sleeping with a light on? (dark room: lights off, cover standby lights, curtains shut; light during sleep, Mason et al. 2022; 13.3 s, question hook, second "Sleep fix" series reel) | media/2026-12-12/operatorhabits_2026-12-12_reel.mp4 | 6b1a4bd9563a660e27a245e5 | scheduled |
 | 2026-12-13 | 18:00 | reel | Mindset | Comparing your day 1 to someone's year 10? (compare this month to last month, not to others; 13.1 s, question hook, no research claim) | media/2026-12-13/operatorhabits_2026-12-13_reel.mp4 | 6b1b9d1e623bb2854050b26a | scheduled |
-| 2026-12-14 | 18:00 | reel | Money | December spending with no limit? (write one December spending limit tonight, check it before every buy; 13.0 s, question hook, seasonal, no research claim) | media/2026-12-14/operatorhabits_2026-12-14_reel.mp4 | PENDING | ready |
+| 2026-12-14 | 18:00 | reel | Money | December spending with no limit? (write one December spending limit tonight, check it before every buy; 13.0 s, question hook, seasonal, no research claim) | media/2026-12-14/operatorhabits_2026-12-14_reel.mp4 | 6b1ceeafeb81417f37f35bb3 | scheduled |
 
 - 2026-11-16: Monday weekly report sent by notification (stock key still missing, carousels still paused pending Mateo's Account Status check).
 - 2026-11-17: daily run done (Tuesday, no report per weekly cadence). Queue: reels 11-17, 11-18, 11-19 at 18:00; carousels still paused.
@@ -125,3 +125,4 @@ Notes:
 
 - 2026-12-10: daily run done (Thursday, no report per weekly cadence). Queue: reels 12-10, 12-11, 12-12 at 18:00; carousels still paused.
 - 2026-12-11: daily run done (Friday, no report per weekly cadence). Queue: reels 12-11, 12-12, 12-13 at 18:00; carousels still paused.
+- 2026-12-12: daily run done (Saturday, no report per weekly cadence). Queue: reels 12-12, 12-13, 12-14 at 18:00; carousels still paused. Note: create_post now needs the video as {video: {url}} (no id); upload_asset still needs extra connector permission.
