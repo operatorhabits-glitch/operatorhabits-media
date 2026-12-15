@@ -1291,3 +1291,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #deepwork #focus #productivitytips #habits
 
 Source: none needed (task-definition habit, no research claim).
+
+## 2026-12-16 reel — Sleep fix #3: Cold feet in bed? (Energy, 12.7 s, question hook, "Sleep fix" series)
+Cold feet in bed?
+
+Sleep fix no. 3: one small change for better nights.
+
+In a small lab study of six young men, wearing bed socks helped them fall asleep about 7 minutes faster on average.
+
+Tonight: warm socks on. Keep the bedroom cool.
+
+Socks in bed: yes or never?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #sleephabits #eveningroutine #energy #habits
+
+Source: Ko & Lee (2018), "Effects of feet warming using bed socks on sleep quality and thermoregulatory responses in a cool environment", J Physiol Anthropol 37:13 (n=6 young men, 23 °C room; sleep onset 7.5 ± 5.3 min shorter with bed socks, P = 0.018; very small study, so always say "small").

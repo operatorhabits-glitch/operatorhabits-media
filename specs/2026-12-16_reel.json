@@ -1,0 +1,9 @@
+{
+ "shift": 0,
+ "scenes": [
+  {"size": 132, "num": "Sleep fix #3", "lines": ["Cold feet", "*in *bed?"]},
+  {"size": 104, "lines": ["In a small lab study, young men wearing bed socks *fell *asleep *faster."]},
+  {"size": 108, "lines": ["Tonight: *warm *socks on. Keep the bedroom cool."]},
+  {"size": 128, "lines": ["Follow for *one habit a day."]}
+ ]
+}
