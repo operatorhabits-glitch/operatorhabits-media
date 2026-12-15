@@ -1257,3 +1257,37 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #moneyhabits #spending #smallbusiness #habits
 
 Source: none needed (budgeting habit, no research claim).
+
+## 2026-12-15 reel — Meetings scattered all day? (Focus, 13.1 s, question hook, short reel, no research claim)
+Meetings scattered all day?
+
+The gaps between them are too short to start anything real.
+
+Two meetings back to back leave one long gap instead of two short ones.
+
+Tonight: move one meeting next to another. Keep the gap for real work.
+
+How many meetings do you have tomorrow?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #deepwork #focus #timemanagement #habits
+
+Source: none needed (calendar habit, no research claim).
+
+## 2026-12-17 reel — Task that never feels finished? (Focus, 13.7 s, question hook, short reel, no research claim)
+Task that never feels finished?
+
+Without a finish line, you keep polishing what was already good enough.
+
+One line about what done looks like tells you when to stop.
+
+Tonight: pick tomorrow's main task. Write what done looks like, in one line.
+
+Which task are you still polishing?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #deepwork #focus #productivitytips #habits
+
+Source: none needed (task-definition habit, no research claim).
