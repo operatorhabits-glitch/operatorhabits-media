@@ -1308,3 +1308,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #sleephabits #eveningroutine #energy #habits
 
 Source: Ko & Lee (2018), "Effects of feet warming using bed socks on sleep quality and thermoregulatory responses in a cool environment", J Physiol Anthropol 37:13 (n=6 young men, 23 °C room; sleep onset 7.5 ± 5.3 min shorter with bed socks, P = 0.018; very small study, so always say "small").
+
+## 2026-12-18 reel — Sleep fix #4: Stuffy bedroom at night? (Energy, 12.4 s, question hook, "Sleep fix" series)
+Stuffy bedroom at night?
+
+Sleep fix no. 4: one small change for better nights.
+
+In a small study of Danish bedrooms during the heating season, people slept longer and rated their sleep better with a window open.
+
+Tonight: open the window a crack. Add a blanket if it gets cold.
+
+Window open or closed in winter?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #sleephabits #eveningroutine #energy #habits
+
+Source: "A field intervention study of the effects of window and door opening…", Building and Environment 225 (2022) 109630 (40 Danish bedrooms in the heating season, 29 analysed; longer sleep and better self-rated sleep with windows open, no similar effect with doors open; small study, so always say "small"). Supported by Indoor Air (2015), PMID 26452168 (two dorm-room experiments, N = 14 and 16; better objectively measured sleep quality with lower bedroom CO2).

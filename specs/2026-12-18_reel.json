@@ -1,0 +1,9 @@
+{
+ "shift": 0,
+ "scenes": [
+  {"size": 132, "num": "Sleep fix #4", "lines": ["Stuffy bedroom", "*at *night?"]},
+  {"size": 104, "lines": ["In a small Danish study, people *slept *longer with a window open."]},
+  {"size": 108, "lines": ["Tonight: open the window *a *crack. Add a blanket."]},
+  {"size": 128, "lines": ["Follow for *one habit a day."]}
+ ]
+}
