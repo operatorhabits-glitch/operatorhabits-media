@@ -1325,3 +1325,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #sleephabits #eveningroutine #energy #habits
 
 Source: "A field intervention study of the effects of window and door opening…", Building and Environment 225 (2022) 109630 (40 Danish bedrooms in the heating season, 29 analysed; longer sleep and better self-rated sleep with windows open, no similar effect with doors open; small study, so always say "small"). Supported by Indoor Air (2015), PMID 26452168 (two dorm-room experiments, N = 14 and 16; better objectively measured sleep quality with lower bedroom CO2).
+
+## 2026-12-19 reel — Same prices as two years ago? (Money, 13.0 s, question hook, pricing angle)
+Same prices as two years ago?
+
+Software, rent, suppliers: check what they cost you then and now.
+
+If your costs went up and your price didn't, you took the pay cut.
+
+Tonight: pick one price. Write the new number for January.
+
+When did you last change your prices?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #moneyhabits #pricing #smallbusiness #habits
+
+No research claim.
