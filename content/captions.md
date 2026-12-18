@@ -1342,3 +1342,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #moneyhabits #pricing #smallbusiness #habits
 
 No research claim.
+
+## 2026-12-20 reel — Feel behind this year? (Mindset, 13.2 s, question hook, year-end angle)
+Feel behind this year?
+
+You remember what's still open. You forget what you finished.
+
+Your calendar keeps a better record than your memory does.
+
+Tonight: scroll your calendar from January. Write down 3 things you finished.
+
+What's one thing you finished this year?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #mindset #yearend #entrepreneurhabits #habits
+
+No research claim.
