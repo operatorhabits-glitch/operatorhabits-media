@@ -1359,3 +1359,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #mindset #yearend #entrepreneurhabits #habits
 
 No research claim.
+
+## 2026-12-21 reel — Sleep fix #5: Woken by every noise? (Energy, 13.3 s, question hook, "Sleep fix" series)
+Woken by every noise?
+
+Sleep fix no. 5: one small change for better nights.
+
+In a small lab study of healthy adults, foam earplugs largely protected deep sleep from aircraft noise.
+
+Tonight: phone on silent. Try soft earplugs, and check you can still hear your alarm.
+
+What wakes you up most often?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #sleephabits #eveningroutine #energy #habits
+
+Source: Basner et al. (2026), SLEEP, doi 10.1093/sleep/zsag001 (25 healthy adults aged 21–41, 7 lab nights; aircraft noise cut deep sleep by about 23 min, earplugs largely prevented it, less so at 65 dB; checked via the press release and the journal's editorial, not the full paper; small study, so always say "small"). Background: Basner & McGuire (2018), PMC5877064 (WHO review: louder road, rail and aircraft noise linked to more awakenings).

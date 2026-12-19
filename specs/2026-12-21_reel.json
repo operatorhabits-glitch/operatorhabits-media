@@ -1,0 +1,9 @@
+{
+ "shift": 0,
+ "scenes": [
+  {"size": 132, "num": "Sleep fix #5", "lines": ["Woken by", "*every *noise?"]},
+  {"size": 104, "lines": ["In a small lab study, earplugs protected *deep *sleep from aircraft noise."]},
+  {"size": 108, "lines": ["Tonight: phone *on *silent. Try soft earplugs."]},
+  {"size": 128, "lines": ["Follow for *one habit a day."]}
+ ]
+}
