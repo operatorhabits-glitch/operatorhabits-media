@@ -1376,3 +1376,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #sleephabits #eveningroutine #energy #habits
 
 Source: Basner et al. (2026), SLEEP, doi 10.1093/sleep/zsag001 (25 healthy adults aged 21–41, 7 lab nights; aircraft noise cut deep sleep by about 23 min, earplugs largely prevented it, less so at 65 dB; checked via the press release and the journal's editorial, not the full paper; small study, so always say "small"). Background: Basner & McGuire (2018), PMC5877064 (WHO review: louder road, rail and aircraft noise linked to more awakenings).
+
+## 2026-12-22 reel — Dreading one task all week? (Focus, 12.3 s, question hook, feeling-hook experiment)
+Dreading one task all week?
+
+The longer it waits, the bigger it looks.
+
+You don't have to finish it tomorrow. You only have to know where it starts.
+
+Tonight: write down only the first five minutes of it. Start there tomorrow.
+
+Which task have you been putting off?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #focushabits #procrastination #deepwork #habits
+
+No research claim.
