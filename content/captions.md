@@ -1393,3 +1393,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #focushabits #procrastination #deepwork #habits
 
 No research claim.
+
+## 2026-12-23 reel — Feel guilty taking time off? (Mindset, 12.7 s, question hook, feeling-hook experiment)
+Feel guilty taking time off?
+
+You close the laptop. Your head keeps working.
+
+It's easier to step away when you know exactly where you'll pick it up again.
+
+Tonight: write down the first task for your first day back. Then leave it there.
+
+What makes it hard for you to switch off?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #mindset #timeoff #entrepreneurhabits #habits
+
+No research claim.
