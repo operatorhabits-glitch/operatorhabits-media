@@ -102,9 +102,10 @@ Notes:
 | 2026-12-17 | 18:00 | reel | Focus | Task that never feels finished? (write what done looks like in one line; 13.7 s, question hook, no research claim) | media/2026-12-17/operatorhabits_2026-12-17_reel.mp4 | 6b20e39174ffe4dab46000b4 | sent |
 | 2026-12-18 | 18:00 | reel | Energy | Sleep fix #4: Stuffy bedroom at night? (window open a crack, extra blanket; Danish heating-season field study, Building and Environment 2022; 12.4 s, question hook, fourth "Sleep fix" series reel) | media/2026-12-18/operatorhabits_2026-12-18_reel.mp4 | 6b2234bbff6a69206475a5fd | sent |
 | 2026-12-19 | 18:00 | reel | Money | Same prices as two years ago? (pick one price, write the new number for January; 13.0 s, question hook, pricing angle, no research claim) | media/2026-12-19/operatorhabits_2026-12-19_reel.mp4 | 6b2386109e2b71323a1f3dd5 | sent |
-| 2026-12-20 | 18:00 | reel | Mindset | Feel behind this year? (scroll the calendar from January, write down 3 things you finished; 13.2 s, question hook, year-end angle, no research claim) | media/2026-12-20/operatorhabits_2026-12-20_reel.mp4 | 6b24d79e93eccca857ba6a02 | scheduled |
+| 2026-12-20 | 18:00 | reel | Mindset | Feel behind this year? (scroll the calendar from January, write down 3 things you finished; 13.2 s, question hook, year-end angle, no research claim) | media/2026-12-20/operatorhabits_2026-12-20_reel.mp4 | 6b24d79e93eccca857ba6a02 | sent |
 | 2026-12-21 | 18:00 | reel | Energy | Sleep fix #5: Woken by every noise? (phone on silent, soft earplugs; earplugs vs aircraft noise lab study, Basner et al. 2026, n=25; 13.3 s, question hook, fifth "Sleep fix" series reel) | media/2026-12-21/operatorhabits_2026-12-21_reel.mp4 | 6b26294826775268ff31a4b3 | scheduled |
 | 2026-12-22 | 18:00 | reel | Focus | Dreading one task all week? (write only the first five minutes of it tonight, start there tomorrow; 12.3 s, question hook, feeling-hook experiment, no research claim) | media/2026-12-22/operatorhabits_2026-12-22_reel.mp4 | 6b277acc425e7504c4886ee5 | scheduled |
+| 2026-12-23 | 18:00 | reel | Mindset | Feel guilty taking time off? (write down the first task for your first day back, then leave it there; 12.7 s, question hook, feeling-hook experiment, holiday angle, no research claim) | media/2026-12-23/operatorhabits_2026-12-23_reel.mp4 | 6b28cc0d1ade8fa540f00712 | scheduled |
 
 - 2026-11-16: Monday weekly report sent by notification (stock key still missing, carousels still paused pending Mateo's Account Status check).
 - 2026-11-17: daily run done (Tuesday, no report per weekly cadence). Queue: reels 11-17, 11-18, 11-19 at 18:00; carousels still paused.
@@ -140,3 +141,4 @@ Notes:
 - 2026-12-18: daily run done (Friday, no report per weekly cadence). Queue: reels 12-18, 12-19, 12-20 at 18:00; carousels still paused.
 - 2026-12-19: daily run done (Saturday, no report per weekly cadence). Queue: reels 12-19, 12-20, 12-21 at 18:00; carousels still paused.
 - 2026-12-20: daily run done (Sunday, no report per weekly cadence; Sunday web research done). Queue: reels 12-20, 12-21, 12-22 at 18:00; carousels still paused.
+- 2026-12-21: daily run done; Monday weekly report sent by notification (stock key still missing, carousels still paused pending Mateo's Account Status check). Queue: reels 12-21, 12-22, 12-23 at 18:00; carousels still paused.
