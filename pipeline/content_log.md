@@ -106,6 +106,7 @@ Notes:
 | 2026-12-21 | 18:00 | reel | Energy | Sleep fix #5: Woken by every noise? (phone on silent, soft earplugs; earplugs vs aircraft noise lab study, Basner et al. 2026, n=25; 13.3 s, question hook, fifth "Sleep fix" series reel) | media/2026-12-21/operatorhabits_2026-12-21_reel.mp4 | 6b26294826775268ff31a4b3 | sent |
 | 2026-12-22 | 18:00 | reel | Focus | Dreading one task all week? (write only the first five minutes of it tonight, start there tomorrow; 12.3 s, question hook, feeling-hook experiment, no research claim) | media/2026-12-22/operatorhabits_2026-12-22_reel.mp4 | 6b277acc425e7504c4886ee5 | scheduled |
 | 2026-12-23 | 18:00 | reel | Mindset | Feel guilty taking time off? (write down the first task for your first day back, then leave it there; 12.7 s, question hook, feeling-hook experiment, holiday angle, no research claim) | media/2026-12-23/operatorhabits_2026-12-23_reel.mp4 | 6b28cc0d1ade8fa540f00712 | scheduled |
+| 2026-12-24 | 18:00 | reel | Money | Scared to open your bank app? (open the bank app tonight, write down one number; 13.5 s, question hook, feeling-hook experiment, no research claim) | media/2026-12-24/operatorhabits_2026-12-24_reel.mp4 | 6b2a1db357f52dcb1106e63d | scheduled |
 
 - 2026-11-16: Monday weekly report sent by notification (stock key still missing, carousels still paused pending Mateo's Account Status check).
 - 2026-11-17: daily run done (Tuesday, no report per weekly cadence). Queue: reels 11-17, 11-18, 11-19 at 18:00; carousels still paused.
@@ -142,3 +143,4 @@ Notes:
 - 2026-12-19: daily run done (Saturday, no report per weekly cadence). Queue: reels 12-19, 12-20, 12-21 at 18:00; carousels still paused.
 - 2026-12-20: daily run done (Sunday, no report per weekly cadence; Sunday web research done). Queue: reels 12-20, 12-21, 12-22 at 18:00; carousels still paused.
 - 2026-12-21: daily run done; Monday weekly report sent by notification (stock key still missing, carousels still paused pending Mateo's Account Status check). Queue: reels 12-21, 12-22, 12-23 at 18:00; carousels still paused.
+- 2026-12-22: daily run done (Tuesday, no report per weekly cadence). Queue: reels 12-22, 12-23, 12-24 at 18:00; carousels still paused.
