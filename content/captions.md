@@ -1410,3 +1410,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #mindset #timeoff #entrepreneurhabits #habits
 
 No research claim.
+
+## 2026-12-24 reel — Scared to open your bank app? (Money, 13.5 s, question hook, feeling-hook experiment)
+Scared to open your bank app?
+
+Not looking doesn't change the number. It only makes it bigger in your head.
+
+A number you know is a number you can plan around.
+
+Tonight: open it. Write down one number: what's in there. That's all.
+
+How often do you check your business account?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #moneyhabits #cashflow #entrepreneurhabits #habits
+
+No research claim.
