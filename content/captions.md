@@ -1427,3 +1427,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #moneyhabits #cashflow #entrepreneurhabits #habits
 
 No research claim.
+
+## 2026-12-25 reel — Mind racing the moment you lie down? (Energy, 16.0 s, question/feeling hook, evening sleep, no series label)
+Mind racing the moment you lie down?
+
+Bed is the first quiet moment of the day, so every open worry shows up there.
+
+In a small study, people who wrote their worries down early in the evening, each with a next step, had less worry at bedtime.
+
+Tonight, after dinner: write each worry and one next step. Then close the notebook.
+
+What keeps your mind busy at night?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #sleephabits #eveningroutine #energy #habits
+
+Source: Carney & Waters (2006), Behavioral Sleep Medicine 4(1):13–28, "Effects of a structured problem-solving procedure on pre-sleep cognitive arousal in college students with insomnia" (early-evening "constructive worry" worksheet: worry plus next step; lower pre-sleep cognitive arousal; small student sample, so always say "small"). Not medical advice.
