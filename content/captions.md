@@ -1444,3 +1444,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #sleephabits #eveningroutine #energy #habits
 
 Source: Carney & Waters (2006), Behavioral Sleep Medicine 4(1):13–28, "Effects of a structured problem-solving procedure on pre-sleep cognitive arousal in college students with insomnia" (early-evening "constructive worry" worksheet: worry plus next step; lower pre-sleep cognitive arousal; small student sample, so always say "small"). Not medical advice.
+
+## 2026-12-26 reel — Overwhelmed every time you open your to-do list? (Focus, 14.0 s, question/feeling hook, feeling-hook experiment)
+Overwhelmed every time you open your to-do list?
+
+A list of 40 things reads like 40 alarms.
+
+Tomorrow only needs three of them.
+
+Tonight: pick the 3 that matter tomorrow. Move the rest to a "later" list.
+
+How long is your to-do list right now?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #focus #deepwork #entrepreneurhabits #habits
+
+No research claim.
