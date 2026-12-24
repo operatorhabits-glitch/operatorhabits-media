@@ -108,7 +108,7 @@ Notes:
 | 2026-12-23 | 18:00 | reel | Mindset | Feel guilty taking time off? (write down the first task for your first day back, then leave it there; 12.7 s, question hook, feeling-hook experiment, holiday angle, no research claim) | media/2026-12-23/operatorhabits_2026-12-23_reel.mp4 | 6b28cc0d1ade8fa540f00712 | sent |
 | 2026-12-24 | 18:00 | reel | Money | Scared to open your bank app? (open the bank app tonight, write down one number; 13.5 s, question hook, feeling-hook experiment, no research claim) | media/2026-12-24/operatorhabits_2026-12-24_reel.mp4 | 6b2a1db357f52dcb1106e63d | scheduled |
 | 2026-12-25 | 18:00 | reel | Energy | Mind racing the moment you lie down? (write each worry and one next step after dinner, then close the notebook; constructive worry, Carney & Waters 2006, small study; 16.0 s, question/feeling hook, evening sleep, no series label) | media/2026-12-25/operatorhabits_2026-12-25_reel.mp4 | 6b2b6f3826d3a0dbe5717903 | scheduled |
-| 2026-12-26 | 18:00 | reel | Focus | Overwhelmed every time you open your to-do list? (pick the 3 that matter tomorrow, move the rest to a later list; 14.0 s, question/feeling hook, feeling-hook experiment, no research claim) | media/2026-12-26/operatorhabits_2026-12-26_reel.mp4 | PENDING | scheduled |
+| 2026-12-26 | 18:00 | reel | Focus | Overwhelmed every time you open your to-do list? (pick the 3 that matter tomorrow, move the rest to a later list; 14.0 s, question/feeling hook, feeling-hook experiment, no research claim) | media/2026-12-26/operatorhabits_2026-12-26_reel.mp4 | 6b2cc0b0f4651c6202ddba85 | scheduled |
 
 - 2026-11-16: Monday weekly report sent by notification (stock key still missing, carousels still paused pending Mateo's Account Status check).
 - 2026-11-17: daily run done (Tuesday, no report per weekly cadence). Queue: reels 11-17, 11-18, 11-19 at 18:00; carousels still paused.
@@ -147,3 +147,4 @@ Notes:
 - 2026-12-21: daily run done; Monday weekly report sent by notification (stock key still missing, carousels still paused pending Mateo's Account Status check). Queue: reels 12-21, 12-22, 12-23 at 18:00; carousels still paused.
 - 2026-12-22: daily run done (Tuesday, no report per weekly cadence). Queue: reels 12-22, 12-23, 12-24 at 18:00; carousels still paused.
 - 2026-12-23: daily run done (Wednesday, no report per weekly cadence). Sleep fix series check done: dropped the numbered label, kept evening-sleep topics. Queue: reels 12-23, 12-24, 12-25 at 18:00; carousels still paused.
+- 2026-12-24: daily run done (Thursday, no report per weekly cadence). Queue: reels 12-24, 12-25, 12-26 at 18:00; carousels still paused.
