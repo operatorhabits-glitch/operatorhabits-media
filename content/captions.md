@@ -1461,3 +1461,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #focus #deepwork #entrepreneurhabits #habits
 
 No research claim.
+
+## 2026-12-27 reel — Still replaying a decision that went wrong? (Mindset, 13.1 s, question/feeling hook, feeling-hook experiment, year-end angle)
+Still replaying a decision that went wrong?
+
+A bad result doesn't always mean a bad decision. Sometimes you chose well and luck went the other way.
+
+The fair test is what you knew at the time.
+
+Tonight: write what you knew when you made it. Judge that, not the result.
+
+Which decision from this year do you keep replaying?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #decisionmaking #operatormindset #entrepreneurhabits #habits
+
+No research claim.
