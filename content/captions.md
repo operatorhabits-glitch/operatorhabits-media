@@ -1478,3 +1478,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #decisionmaking #operatormindset #entrepreneurhabits #habits
 
 No research claim.
+
+## 2026-12-28 reel — Street light coming in through the curtains? (Energy, 16.3 s, question hook, evening sleep, no series label)
+Street light coming in through the curtains?
+
+Not every bedroom can get fully dark.
+
+In a study of young adults, people who slept with an eye mask learned better and were more alert the next day than when the mask let light through.
+
+Tonight: put a soft eye mask next to your pillow. Wear it when the lights go off.
+
+How dark is your bedroom at night?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #sleephabits #eveningroutine #energy #habits
+
+Source: Greenfield et al. (2023), Sleep 46(3):zsac305, "Wearing an eye mask during overnight sleep improves episodic learning and alertness" (PMID 36521010; healthy young adults, eye mask vs light-permitting control mask). Not medical advice.
