@@ -1495,3 +1495,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #sleephabits #eveningroutine #energy #habits
 
 Source: Greenfield et al. (2023), Sleep 46(3):zsac305, "Wearing an eye mask during overnight sleep improves episodic learning and alertness" (PMID 36521010; healthy young adults, eye mask vs light-permitting control mask). Not medical advice.
+
+## 2026-12-29 reel — Checking work email in bed? (Focus, 13.6 s, question hook, sleep-adjacent experiment)
+Checking work email in bed?
+
+One message at 11 p.m. and your head is back at work.
+
+It can wait until morning. Your attention can't get those hours back.
+
+Tonight: pick a last email time. After that, work apps stay closed.
+
+What time do you stop checking email?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #deepwork #focus #entrepreneurhabits #habits
+
+No research claim.
