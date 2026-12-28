@@ -1512,3 +1512,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #deepwork #focus #entrepreneurhabits #habits
 
 No research claim.
+
+## 2026-12-30 reel — Shopping on your phone in bed? (Money, 11.9 s, question hook, sleep-adjacent experiment)
+Shopping on your phone in bed?
+
+Late at night, everything in the cart looks like a good idea.
+
+The same item will still be there at breakfast. The urge often won't.
+
+Tonight: leave it in the cart. Decide in the morning.
+
+What was the last thing you bought after midnight?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #moneyhabits #spending #entrepreneurhabits #habits
+
+No research claim.
