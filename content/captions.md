@@ -1529,3 +1529,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #moneyhabits #spending #entrepreneurhabits #habits
 
 No research claim.
+
+## 2026-12-31 reel — Planning all of 2027 in bed? (Mindset, 11.9 s, question hook, sleep-adjacent experiment, New Year's Eve angle)
+Planning all of 2027 in bed?
+
+Ten goals at midnight is too many to keep.
+
+Pick the one habit that would matter most if it stuck all year.
+
+Tonight: write that one habit down. Then lights off.
+
+Which one habit are you taking into 2027?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #newyear #habits #entrepreneurhabits #operatormindset
+
+No research claim.
