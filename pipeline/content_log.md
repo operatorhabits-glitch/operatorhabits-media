@@ -114,7 +114,7 @@ Notes:
 | 2026-12-29 | 18:00 | reel | Focus | Checking work email in bed? (pick a last email time tonight, work apps closed after it; 13.6 s, question hook, sleep-adjacent experiment, no research claim) | media/2026-12-29/operatorhabits_2026-12-29_reel.mp4 | 6b30b56f08ffecf39ecee7d1 | sent |
 | 2026-12-30 | 18:00 | reel | Money | Shopping on your phone in bed? (leave it in the cart tonight, decide in the morning; 11.9 s, question hook, sleep-adjacent experiment, no research claim) | media/2026-12-30/operatorhabits_2026-12-30_reel.mp4 | 6b3206adda623337d27df858 | scheduled |
 | 2026-12-31 | 18:00 | reel | Mindset | Planning all of 2027 in bed? (write one habit you'll keep tonight, then lights off; 11.9 s, question hook, sleep-adjacent experiment, New Year's Eve angle, no research claim) | media/2026-12-31/operatorhabits_2026-12-31_reel.mp4 | 6b335845540cfa944389177a | scheduled |
-| 2027-01-01 | 18:00 | reel | Focus | Phone is the first thing you grab in the morning? (charge it outside the bedroom tonight, alarm clock instead; 15.0 s, question hook, sleep-adjacent experiment, New Year's Day angle, no research claim) | media/2027-01-01/operatorhabits_2027-01-01_reel.mp4 | PENDING | scheduled |
+| 2027-01-01 | 18:00 | reel | Focus | Phone is the first thing you grab in the morning? (charge it outside the bedroom tonight, alarm clock instead; 15.0 s, question hook, sleep-adjacent experiment, New Year's Day angle, no research claim) | media/2027-01-01/operatorhabits_2027-01-01_reel.mp4 | 6b34a9a4ea7c68aecbfddefa | scheduled |
 
 - 2026-11-16: Monday weekly report sent by notification (stock key still missing, carousels still paused pending Mateo's Account Status check).
 - 2026-11-17: daily run done (Tuesday, no report per weekly cadence). Queue: reels 11-17, 11-18, 11-19 at 18:00; carousels still paused.
@@ -159,3 +159,4 @@ Notes:
 - 2026-12-27: daily run done (Sunday, no report per weekly cadence; Sunday web research done). Queue: reels 12-27, 12-28, 12-29 at 18:00; carousels still paused.
 - 2026-12-28: daily run done; Monday weekly report sent by notification (stock key still missing, carousels still paused pending Mateo's Account Status check). Feeling-hook experiment dropped. Queue: reels 12-28, 12-29, 12-30 at 18:00; carousels still paused.
 - 2026-12-29: daily run done (Tuesday, no report per weekly cadence). Queue: reels 12-29, 12-30, 12-31 at 18:00; carousels still paused. create_post with {video: {url}} still works.
+- 2026-12-30: daily run done (Wednesday, no report per weekly cadence). Queue: reels 12-30, 12-31, 01-01 at 18:00; carousels still paused. create_post with {video: {url}} still works.
