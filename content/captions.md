@@ -1546,3 +1546,20 @@ Follow @operatorhabits for one habit a day.
 #founderhabits #newyear #habits #entrepreneurhabits #operatormindset
 
 No research claim.
+
+## 2027-01-01 reel — Phone is the first thing you grab in the morning? (Focus, 15.0 s, question hook, sleep-adjacent experiment, New Year's Day angle)
+Phone is the first thing you grab in the morning?
+
+If it sleeps next to you, other people's messages set your first hour.
+
+Your first hour of 2027 can be yours.
+
+Tonight: charge it outside the bedroom. Use a cheap alarm clock instead.
+
+What's the first thing you check when you wake up?
+
+Follow @operatorhabits for one habit a day.
+
+#founderhabits #focus #deepwork #entrepreneurhabits #habits
+
+No research claim.
